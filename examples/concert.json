@@ -1,0 +1,13 @@
+{
+  "minutes": 6,
+  "target_wait": 1,
+  "lanes": [
+    {"name": "main", "per_minute": 5, "open": [[0, 6]]},
+    {"name": "east", "per_minute": 5, "open": [[2, 4]]}
+  ],
+  "arrivals": [
+    {"minute": 0, "people": 18},
+    {"minute": 1, "people": 9},
+    {"minute": 4, "people": 6}
+  ]
+}
